@@ -1,0 +1,214 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f8ff;  /* light sky blue */
+  color: #333;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  background-color: #ffffff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: #0A3D62;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #0A3D62;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: #4DA6FF;
+}
+
+/* Navbar Buttons */
+.buttons .btn {
+  padding: 0.9rem 2rem;
+  font-size: 1.1rem;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.buttons .btn:hover {
+  transform: scale(1.05);
+}
+
+/* Login Button in Navbar (text-only) */
+.btn-login {
+  background: none;
+  color: #0A3D62;
+  border: none;
+  padding: 0.9rem 1.5rem;
+}
+
+.btn-login:hover {
+  color: #4DA6FF;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5rem 5%;
+  flex-wrap: wrap;
+  background-color: #E6F0FF; /* very light blue */
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h1 {
+  font-size: 2.8rem;
+  color: #0A3D62;
+  margin-bottom: 1rem;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+  color: #333;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1.5rem;
+}
+
+/* Hero & Buttons Sky Blue */
+.btn-sky {
+  background-color: #4DA6FF; /* sky blue */
+  color: white;
+  border: none;
+  padding: 1rem 2.5rem;
+  font-size: 1.2rem;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.btn-sky:hover {
+  background-color: #1A8CFF;
+  transform: translateY(-2px);
+}
+
+.btn-sky-outline {
+  background-color: #E6F0FF;
+  color: #4DA6FF;
+  border: 2px solid #4DA6FF;
+  padding: 1rem 2.5rem;
+  font-size: 1.2rem;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-sky-outline:hover {
+  background-color: #D0E4FF;
+  transform: translateY(-2px);
+}
+
+/* Hero Image */
+.hero-img img {
+  max-width: 600px;
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Login / Signup Containers */
+/* Login & Signup Form Styling */
+/* Login / Signup Containers */
+.login-container {
+  max-width: 400px;
+  margin: 100px auto;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border-radius: 15px;
+  text-align: center;
+  background-color: #ffffff; /* white card look */
+}
+
+/* Make form elements consistent and neat */
+.login-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem; /* even spacing between inputs */
+  margin-top: 1rem;
+}
+
+.login-container input {
+  width: 90%; /* not full, just slightly inset */
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  margin: 0 auto; /* center input inside container */
+}
+
+/* Button same width as inputs */
+.login-container button {
+  width: 90%;
+  margin: 0.5rem auto 0 auto;
+  padding: 0.8rem;
+  font-size: 1.05rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background-color: #4DA6FF;
+  color: white;
+  font-weight: 600;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.login-container button:hover {
+  background-color: #1A8CFF;
+  transform: translateY(-2px);
+}
+
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 3rem 5%;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .hero-buttons .btn {
+    width: 220px;
+    margin: 0 auto;
+  }
+
+  .hero-img img {
+    max-width: 450px;
+  }
+}
